@@ -1,0 +1,116 @@
+{
+  "session_start": "20260313_201542",
+  "total_entries": 5,
+  "total_exits": 7,
+  "peak_occupancy": 1,
+  "events": [
+    {
+      "timestamp": "2026-03-13T20:15:15.924925",
+      "track_id": 5,
+      "direction": "exit",
+      "position": [
+        1000,
+        368
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:16.495674",
+      "track_id": 3,
+      "direction": "entry",
+      "position": [
+        190,
+        352
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:18.840487",
+      "track_id": 8,
+      "direction": "entry",
+      "position": [
+        1036,
+        353
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:18.906194",
+      "track_id": 1,
+      "direction": "exit",
+      "position": [
+        472,
+        367
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:23.210431",
+      "track_id": 37,
+      "direction": "exit",
+      "position": [
+        394,
+        367
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:25.279225",
+      "track_id": 34,
+      "direction": "entry",
+      "position": [
+        1263,
+        352
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:26.600540",
+      "track_id": 21,
+      "direction": "exit",
+      "position": [
+        624,
+        367
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:27.552615",
+      "track_id": 36,
+      "direction": "exit",
+      "position": [
+        374,
+        367
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:29.469199",
+      "track_id": 41,
+      "direction": "exit",
+      "position": [
+        1232,
+        368
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:35.226583",
+      "track_id": 68,
+      "direction": "exit",
+      "position": [
+        276,
+        368
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:38.373719",
+      "track_id": 50,
+      "direction": "entry",
+      "position": [
+        637,
+        355
+      ]
+    },
+    {
+      "timestamp": "2026-03-13T20:15:39.912296",
+      "track_id": 67,
+      "direction": "entry",
+      "position": [
+        238,
+        352
+      ]
+    }
+  ]
+}
